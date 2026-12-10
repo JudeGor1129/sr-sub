@@ -66,7 +66,6 @@ trojan://humanity@130.12.46.156:443?security=tls&sni=www.cordweave.com&insecure=
 trojan://humanity@131.196.254.151:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%B2%F0%9F%87%BD%E5%A2%A8%E8%A5%BF%E5%93%A5
 trojan://humanity@141.164.56.22:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%B0%F0%9F%87%B7%E9%9F%A9%E5%9B%BD%2003
 trojan://humanity@141.98.41.20:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BD%2007
-trojan://humanity@143.110.175.165:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E8%8B%B1%E5%9B%BD%20%282%29
 trojan://humanity@143.246.223.110:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E7%BE%8E%E5%9B%BD%20%2825%29
 trojan://humanity@152.70.86.199:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%AF%F0%9F%87%B5%E6%97%A5%E6%9C%AC%2005
 trojan://humanity@157.245.159.88:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E6%96%B0%E5%8A%A0%E5%9D%A1%20%282%29
@@ -113,11 +112,11 @@ trojan://humanity@38.207.177.204:443?security=tls&sni=www.cordweave.com&insecure
 trojan://humanity@43.161.233.40:8443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%AD%F0%9F%87%B0%E9%A6%99%E6%B8%AF%2007
 trojan://humanity@43.164.132.109:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%B0%F0%9F%87%B7%E9%9F%A9%E5%9B%BD%2002
 trojan://humanity@45.196.235.64:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E9%A6%99%E6%B8%AF%20%284%29
+trojan://humanity@45.8.115.202:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%AF%F0%9F%87%B5%E6%97%A5%E6%9C%AC%2003
 trojan://humanity@47.57.181.17:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E9%A6%99%E6%B8%AF%20%282%29
 trojan://humanity@5.181.158.96:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%B2%F0%9F%87%A9%E6%91%A9%E5%B0%94%E5%A4%9A%E7%93%A6%2002
 trojan://humanity@5.253.29.83:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%AE%F0%9F%87%B3%E5%8D%B0%E5%BA%A6
 trojan://humanity@54.116.249.102:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E9%9F%A9%E5%9B%BD
-trojan://humanity@68.64.180.218:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%AD%F0%9F%87%B0%E9%A6%99%E6%B8%AF%2009
 trojan://humanity@76.13.188.13:8443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%B2%F0%9F%87%BE%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A
 trojan://humanity@82.118.18.179:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%E7%BE%8E%E5%9B%BD%20%2823%29
 trojan://humanity@83.228.199.3:443?security=tls&sni=www.cordweave.com&insecure=1&allowInsecure=1&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%AD%E7%91%9E%E5%A3%AB
